@@ -22,11 +22,4 @@
       <img src="https://raw.githubusercontent.com/KrishPatil512/V2WifiEnabledDogTreatDispensor/main/images/TopCloseupe.jpeg" alt="Top view of the assembled treat carousel loaded with dog treats" height="95">
     </td>
   </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <strong><a href="https://github.com/aaravs-s/stasis-hxthm">Stasis — Hackathon Project</a></strong><br>
-      <img src="images/stasis/hardware-demo.png" alt="Stasis hackathon hardware prototype on the workbench" height="120">
-      <img src="images/stasis/hand-tracking-demo.png" alt="Stasis demo showing hand tracking on a laptop display" height="120">
-    </td>
-  </tr>
 </table>
